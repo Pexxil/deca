@@ -15,3 +15,6 @@ is in `tools/fonts/OFL.txt` and in the mod jar as `OFL_deca`.
 ## Minecraft and Fabric
 
 The project ships no Minecraft or Fabric code and no Mojang assets. Fabric Loader and Fabric API are dependencies.
+
+Deca.exe also contains Fabric API (Apache License 2.0, https://github.com/FabricMC/fabric, unchanged) and uses stb_image by
+Sean Barrett (public domain). Minecraft itself is not included: Deca.exe downloads it from Mojang's own servers.
