@@ -1,7 +1,7 @@
 {
- "surum": "0.6.0",
+ "surum": "0.7.0",
  "exe": "https://raw.githubusercontent.com/Pexxil/deca/main/Deca.exe",
- "boyut": 15778816,
- "sha256": "ddafcec3a90ac3d09cce4c751b6f581c44b608aea9d7fb7962c113515be893d1",
- "yenilik": "Gerçekçi bıçaklar, G tuşuyla gösteri, her özelliğe ayrı renk, ilk açılış soruları ve mod sayfası."
+ "boyut": 15818240,
+ "sha256": "e5773d9b0542e29a92d88b8199a2680a6173dcdf3e371cd51eaa37cd5324eec7",
+ "yenilik": "Deca artık oyunu kendisi indirip kendisi açıyor. Resmî launcher gerekmiyor."
 }

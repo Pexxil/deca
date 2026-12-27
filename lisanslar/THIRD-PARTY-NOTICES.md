@@ -17,4 +17,6 @@ is in `tools/fonts/OFL.txt` and in the mod jar as `OFL_deca`.
 The project ships no Minecraft or Fabric code and no Mojang assets. Fabric Loader and Fabric API are dependencies.
 
 Deca.exe also contains Fabric API (Apache License 2.0, https://github.com/FabricMC/fabric, unchanged) and uses stb_image by
-Sean Barrett (public domain). Minecraft itself is not included: Deca.exe downloads it from Mojang's own servers.
+Sean Barrett (public domain). Minecraft and Java are not included: Deca.exe downloads them
+from Mojang's own servers. To sign in and start the game it downloads Prism Launcher (GPL-3.0, https://github.com/PrismLauncher/PrismLauncher)
+from its makers' own release page, unchanged, and runs it as a separate program.
